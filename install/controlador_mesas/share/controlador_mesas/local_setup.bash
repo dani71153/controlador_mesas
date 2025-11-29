@@ -1,0 +1,1 @@
+/home/daniel/controlador_mesas/build/controlador_mesas/ament_cmake_environment_hooks/local_setup.bash

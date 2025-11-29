@@ -1,0 +1,16 @@
+/home/daniel/controlador_mesas/install/controlador_mesas/lib/controlador_mesas/controlador_mesas
+/home/daniel/controlador_mesas/install/controlador_mesas/share/ament_index/resource_index/package_run_dependencies/controlador_mesas
+/home/daniel/controlador_mesas/install/controlador_mesas/share/ament_index/resource_index/parent_prefix_path/controlador_mesas
+/home/daniel/controlador_mesas/install/controlador_mesas/share/controlador_mesas/environment/ament_prefix_path.sh
+/home/daniel/controlador_mesas/install/controlador_mesas/share/controlador_mesas/environment/ament_prefix_path.dsv
+/home/daniel/controlador_mesas/install/controlador_mesas/share/controlador_mesas/environment/path.sh
+/home/daniel/controlador_mesas/install/controlador_mesas/share/controlador_mesas/environment/path.dsv
+/home/daniel/controlador_mesas/install/controlador_mesas/share/controlador_mesas/local_setup.bash
+/home/daniel/controlador_mesas/install/controlador_mesas/share/controlador_mesas/local_setup.sh
+/home/daniel/controlador_mesas/install/controlador_mesas/share/controlador_mesas/local_setup.zsh
+/home/daniel/controlador_mesas/install/controlador_mesas/share/controlador_mesas/local_setup.dsv
+/home/daniel/controlador_mesas/install/controlador_mesas/share/controlador_mesas/package.dsv
+/home/daniel/controlador_mesas/install/controlador_mesas/share/ament_index/resource_index/packages/controlador_mesas
+/home/daniel/controlador_mesas/install/controlador_mesas/share/controlador_mesas/cmake/controlador_mesasConfig.cmake
+/home/daniel/controlador_mesas/install/controlador_mesas/share/controlador_mesas/cmake/controlador_mesasConfig-version.cmake
+/home/daniel/controlador_mesas/install/controlador_mesas/share/controlador_mesas/package.xml

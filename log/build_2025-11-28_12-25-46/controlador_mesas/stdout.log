@@ -1,0 +1,47 @@
+-- The C compiler identification is GNU 13.3.0
+-- The CXX compiler identification is GNU 13.3.0
+-- Detecting C compiler ABI info
+-- Detecting C compiler ABI info - done
+-- Check for working C compiler: /usr/bin/cc - skipped
+-- Detecting C compile features
+-- Detecting C compile features - done
+-- Detecting CXX compiler ABI info
+-- Detecting CXX compiler ABI info - done
+-- Check for working CXX compiler: /usr/bin/c++ - skipped
+-- Detecting CXX compile features
+-- Detecting CXX compile features - done
+-- Found ament_cmake: 2.5.4 (/opt/ros/jazzy/share/ament_cmake/cmake)
+-- Found Python3: /home/daniel/miniconda3/bin/python3 (found version "3.12.2") found components: Interpreter 
+-- Override CMake install command with custom implementation using symlinks instead of copying resources
+-- Found ament_lint_auto: 0.17.3 (/opt/ros/jazzy/share/ament_lint_auto/cmake)
+-- Added test 'cppcheck' to perform static code analysis on C / C++ code
+-- Configured cppcheck include dirs: $<BUILD_INTERFACE:/home/daniel/controlador_mesas/include>
+-- Configured cppcheck exclude dirs and/or files: 
+-- Added test 'lint_cmake' to check CMake code style
+-- Added test 'uncrustify' to check C / C++ code style
+-- Configured uncrustify additional arguments: 
+-- Added test 'xmllint' to check XML markup files
+-- Configuring done (0.8s)
+-- Generating done (0.0s)
+-- Build files have been written to: /home/daniel/controlador_mesas/build/controlador_mesas
+[ 50%] [32mBuilding CXX object CMakeFiles/controlador_mesas.dir/src/controlador_mesas.cpp.o[0m
+[100%] [32m[1mLinking CXX executable controlador_mesas[0m
+[100%] Built target controlador_mesas
+-- Install configuration: ""
+-- Execute custom install script
+-- Symlinking: /home/daniel/controlador_mesas/install/controlador_mesas/lib/controlador_mesas/controlador_mesas
+-- Symlinking: /home/daniel/controlador_mesas/install/controlador_mesas/share/ament_index/resource_index/package_run_dependencies/controlador_mesas
+-- Symlinking: /home/daniel/controlador_mesas/install/controlador_mesas/share/ament_index/resource_index/parent_prefix_path/controlador_mesas
+-- Symlinking: /home/daniel/controlador_mesas/install/controlador_mesas/share/controlador_mesas/environment/ament_prefix_path.sh
+-- Symlinking: /home/daniel/controlador_mesas/install/controlador_mesas/share/controlador_mesas/environment/ament_prefix_path.dsv
+-- Symlinking: /home/daniel/controlador_mesas/install/controlador_mesas/share/controlador_mesas/environment/path.sh
+-- Symlinking: /home/daniel/controlador_mesas/install/controlador_mesas/share/controlador_mesas/environment/path.dsv
+-- Symlinking: /home/daniel/controlador_mesas/install/controlador_mesas/share/controlador_mesas/local_setup.bash
+-- Symlinking: /home/daniel/controlador_mesas/install/controlador_mesas/share/controlador_mesas/local_setup.sh
+-- Symlinking: /home/daniel/controlador_mesas/install/controlador_mesas/share/controlador_mesas/local_setup.zsh
+-- Symlinking: /home/daniel/controlador_mesas/install/controlador_mesas/share/controlador_mesas/local_setup.dsv
+-- Symlinking: /home/daniel/controlador_mesas/install/controlador_mesas/share/controlador_mesas/package.dsv
+-- Symlinking: /home/daniel/controlador_mesas/install/controlador_mesas/share/ament_index/resource_index/packages/controlador_mesas
+-- Symlinking: /home/daniel/controlador_mesas/install/controlador_mesas/share/controlador_mesas/cmake/controlador_mesasConfig.cmake
+-- Symlinking: /home/daniel/controlador_mesas/install/controlador_mesas/share/controlador_mesas/cmake/controlador_mesasConfig-version.cmake
+-- Symlinking: /home/daniel/controlador_mesas/install/controlador_mesas/share/controlador_mesas/package.xml

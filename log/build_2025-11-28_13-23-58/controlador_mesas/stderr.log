@@ -1,0 +1,7 @@
+[01m[K/home/daniel/controlador_mesas/src/controlador_mesas.cpp:[m[K In constructor ‘[01m[KControladorMesas::[01;32m[KControladorMesas[m[K()[m[K’:
+[01m[K/home/daniel/controlador_mesas/src/controlador_mesas.cpp:58:9:[m[K [01;31m[Kerror: [m[K‘[01m[Klast_feedback_time_[m[K’ was not declared in this scope
+   58 |         [01;31m[Klast_feedback_time_[m[K = this->now();
+      |         [01;31m[K^~~~~~~~~~~~~~~~~~~[m[K
+gmake[2]: *** [CMakeFiles/controlador_mesas.dir/build.make:76: CMakeFiles/controlador_mesas.dir/src/controlador_mesas.cpp.o] Error 1
+gmake[1]: *** [CMakeFiles/Makefile2:137: CMakeFiles/controlador_mesas.dir/all] Error 2
+gmake: *** [Makefile:146: all] Error 2

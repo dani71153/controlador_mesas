@@ -1,0 +1,6 @@
+[ 50%] [32mBuilding CXX object CMakeFiles/controlador_mesas.dir/src/controlador_mesas.cpp.o[0m
+[100%] [32m[1mLinking CXX executable controlador_mesas[0m
+[100%] Built target controlador_mesas
+-- Install configuration: ""
+-- Execute custom install script
+-- Up-to-date symlink: /home/daniel/controlador_mesas/install/controlador_mesas/lib/controlador_mesas/controlador_mesas

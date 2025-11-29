@@ -1,0 +1,10 @@
+[0.018s] Invoking command in '/home/daniel/controlador_mesas/build/controlador_mesas': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/daniel/danbot_v1_ws/install/controlador_motores_v2:/home/daniel/danbot_v1_ws/install/controlador_motores_v1:/home/daniel/danbot_v1_ws/install/cinematica_v1:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/daniel/controlador_mesas/build/controlador_mesas -- -j4 -l4
+[0.078s] [ 50%] [32mBuilding CXX object CMakeFiles/controlador_mesas.dir/src/controlador_mesas.cpp.o[0m
+[0.149s] [01m[K/home/daniel/controlador_mesas/src/controlador_mesas.cpp:5:10:[m[K [01;31m[Kfatal error: [m[Krclcpp/rclcpp.hpp: No such file or directory
+[0.150s]     5 | #include [01;31m[K"rclcpp/rclcpp.hpp"[m[K
+[0.150s]       |          [01;31m[K^~~~~~~~~~~~~~~~~~~[m[K
+[0.150s] compilation terminated.
+[0.151s] gmake[2]: *** [CMakeFiles/controlador_mesas.dir/build.make:76: CMakeFiles/controlador_mesas.dir/src/controlador_mesas.cpp.o] Error 1
+[0.151s] gmake[1]: *** [CMakeFiles/Makefile2:137: CMakeFiles/controlador_mesas.dir/all] Error 2
+[0.151s] gmake: *** [Makefile:146: all] Error 2
+[0.154s] Invoked command in '/home/daniel/controlador_mesas/build/controlador_mesas' returned '2': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/daniel/danbot_v1_ws/install/controlador_motores_v2:/home/daniel/danbot_v1_ws/install/controlador_motores_v1:/home/daniel/danbot_v1_ws/install/cinematica_v1:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/daniel/controlador_mesas/build/controlador_mesas -- -j4 -l4
