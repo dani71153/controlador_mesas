@@ -1,0 +1,25 @@
+[0.027s] Invoking command in '/home/daniel/controlador_mesas/build/controlador_mesas': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/daniel/danbot_v1_ws/install/controlador_motores_v2:/home/daniel/danbot_v1_ws/install/controlador_motores_v1:/home/daniel/danbot_v1_ws/install/cinematica_v1:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/daniel/controlador_mesas/build/controlador_mesas -- -j4 -l4
+[0.207s] [ 50%] [32mBuilding CXX object CMakeFiles/controlador_mesas.dir/src/controlador_mesas.cpp.o[0m
+[21.696s] [100%] [32m[1mLinking CXX executable controlador_mesas[0m
+[22.784s] [100%] Built target controlador_mesas
+[22.797s] Invoked command in '/home/daniel/controlador_mesas/build/controlador_mesas' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/daniel/danbot_v1_ws/install/controlador_motores_v2:/home/daniel/danbot_v1_ws/install/controlador_motores_v1:/home/daniel/danbot_v1_ws/install/cinematica_v1:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/daniel/controlador_mesas/build/controlador_mesas -- -j4 -l4
+[22.810s] Invoking command in '/home/daniel/controlador_mesas/build/controlador_mesas': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/daniel/danbot_v1_ws/install/controlador_motores_v2:/home/daniel/danbot_v1_ws/install/controlador_motores_v1:/home/daniel/danbot_v1_ws/install/cinematica_v1:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --install /home/daniel/controlador_mesas/build/controlador_mesas
+[22.820s] -- Install configuration: ""
+[22.821s] -- Execute custom install script
+[22.822s] -- Up-to-date symlink: /home/daniel/controlador_mesas/install/controlador_mesas/lib/controlador_mesas/controlador_mesas
+[22.823s] -- Up-to-date symlink: /home/daniel/controlador_mesas/install/controlador_mesas/share/ament_index/resource_index/package_run_dependencies/controlador_mesas
+[22.823s] -- Up-to-date symlink: /home/daniel/controlador_mesas/install/controlador_mesas/share/ament_index/resource_index/parent_prefix_path/controlador_mesas
+[22.824s] -- Up-to-date symlink: /home/daniel/controlador_mesas/install/controlador_mesas/share/controlador_mesas/environment/ament_prefix_path.sh
+[22.824s] -- Up-to-date symlink: /home/daniel/controlador_mesas/install/controlador_mesas/share/controlador_mesas/environment/ament_prefix_path.dsv
+[22.824s] -- Up-to-date symlink: /home/daniel/controlador_mesas/install/controlador_mesas/share/controlador_mesas/environment/path.sh
+[22.824s] -- Up-to-date symlink: /home/daniel/controlador_mesas/install/controlador_mesas/share/controlador_mesas/environment/path.dsv
+[22.824s] -- Up-to-date symlink: /home/daniel/controlador_mesas/install/controlador_mesas/share/controlador_mesas/local_setup.bash
+[22.824s] -- Up-to-date symlink: /home/daniel/controlador_mesas/install/controlador_mesas/share/controlador_mesas/local_setup.sh
+[22.825s] -- Up-to-date symlink: /home/daniel/controlador_mesas/install/controlador_mesas/share/controlador_mesas/local_setup.zsh
+[22.825s] -- Up-to-date symlink: /home/daniel/controlador_mesas/install/controlador_mesas/share/controlador_mesas/local_setup.dsv
+[22.825s] -- Symlinking: /home/daniel/controlador_mesas/install/controlador_mesas/share/controlador_mesas/package.dsv
+[22.835s] -- Up-to-date symlink: /home/daniel/controlador_mesas/install/controlador_mesas/share/ament_index/resource_index/packages/controlador_mesas
+[22.836s] -- Up-to-date symlink: /home/daniel/controlador_mesas/install/controlador_mesas/share/controlador_mesas/cmake/controlador_mesasConfig.cmake
+[22.836s] -- Up-to-date symlink: /home/daniel/controlador_mesas/install/controlador_mesas/share/controlador_mesas/cmake/controlador_mesasConfig-version.cmake
+[22.836s] -- Up-to-date symlink: /home/daniel/controlador_mesas/install/controlador_mesas/share/controlador_mesas/package.xml
+[22.838s] Invoked command in '/home/daniel/controlador_mesas/build/controlador_mesas' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/daniel/danbot_v1_ws/install/controlador_motores_v2:/home/daniel/danbot_v1_ws/install/controlador_motores_v1:/home/daniel/danbot_v1_ws/install/cinematica_v1:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --install /home/daniel/controlador_mesas/build/controlador_mesas

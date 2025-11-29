@@ -19,6 +19,7 @@ find_package(geometry_msgs REQUIRED)
 find_package(nav_msgs REQUIRED)
 find_package(std_msgs REQUIRED)
 find_package(nav2_msgs REQUIRED)
+find_package(std_srvs REQUIRED)
 
 # NUEVO: Dependencias para TF2
 find_package(tf2 REQUIRED)
@@ -52,6 +53,7 @@ ament_target_dependencies(controlador_mesas
   tf2
   tf2_ros
   tf2_geometry_msgs
+  std_srvs
 )
 
 # ---------------------------

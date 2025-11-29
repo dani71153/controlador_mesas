@@ -99,6 +99,12 @@ controlador_mesas: /opt/ros/jazzy/lib/libnav2_msgs__rosidl_typesupport_introspec
 controlador_mesas: /opt/ros/jazzy/lib/libnav2_msgs__rosidl_typesupport_cpp.so
 controlador_mesas: /opt/ros/jazzy/lib/libnav2_msgs__rosidl_generator_py.so
 controlador_mesas: /opt/ros/jazzy/lib/libstatic_transform_broadcaster_node.so
+controlador_mesas: /opt/ros/jazzy/lib/libstd_srvs__rosidl_typesupport_fastrtps_c.so
+controlador_mesas: /opt/ros/jazzy/lib/libstd_srvs__rosidl_typesupport_introspection_c.so
+controlador_mesas: /opt/ros/jazzy/lib/libstd_srvs__rosidl_typesupport_fastrtps_cpp.so
+controlador_mesas: /opt/ros/jazzy/lib/libstd_srvs__rosidl_typesupport_introspection_cpp.so
+controlador_mesas: /opt/ros/jazzy/lib/libstd_srvs__rosidl_typesupport_cpp.so
+controlador_mesas: /opt/ros/jazzy/lib/libstd_srvs__rosidl_generator_py.so
 controlador_mesas: /opt/ros/jazzy/lib/libnav_msgs__rosidl_typesupport_fastrtps_c.so
 controlador_mesas: /opt/ros/jazzy/lib/libnav_msgs__rosidl_typesupport_fastrtps_cpp.so
 controlador_mesas: /opt/ros/jazzy/lib/libnav_msgs__rosidl_typesupport_introspection_c.so
@@ -184,11 +190,6 @@ controlador_mesas: /opt/ros/jazzy/lib/libaction_msgs__rosidl_typesupport_introsp
 controlador_mesas: /opt/ros/jazzy/lib/libaction_msgs__rosidl_typesupport_introspection_cpp.so
 controlador_mesas: /opt/ros/jazzy/lib/libaction_msgs__rosidl_typesupport_cpp.so
 controlador_mesas: /opt/ros/jazzy/lib/libaction_msgs__rosidl_generator_py.so
-controlador_mesas: /opt/ros/jazzy/lib/libservice_msgs__rosidl_typesupport_fastrtps_c.so
-controlador_mesas: /opt/ros/jazzy/lib/libservice_msgs__rosidl_typesupport_fastrtps_cpp.so
-controlador_mesas: /opt/ros/jazzy/lib/libservice_msgs__rosidl_typesupport_introspection_c.so
-controlador_mesas: /opt/ros/jazzy/lib/libservice_msgs__rosidl_typesupport_introspection_cpp.so
-controlador_mesas: /opt/ros/jazzy/lib/libservice_msgs__rosidl_typesupport_cpp.so
 controlador_mesas: /opt/ros/jazzy/lib/libunique_identifier_msgs__rosidl_typesupport_fastrtps_c.so
 controlador_mesas: /opt/ros/jazzy/lib/libunique_identifier_msgs__rosidl_typesupport_fastrtps_cpp.so
 controlador_mesas: /opt/ros/jazzy/lib/libunique_identifier_msgs__rosidl_typesupport_introspection_c.so
@@ -202,6 +203,16 @@ controlador_mesas: /opt/ros/jazzy/lib/libtf2_msgs__rosidl_generator_c.so
 controlador_mesas: /opt/ros/jazzy/lib/libgeometry_msgs__rosidl_generator_c.so
 controlador_mesas: /opt/ros/jazzy/lib/libstd_msgs__rosidl_generator_c.so
 controlador_mesas: /opt/ros/jazzy/lib/libaction_msgs__rosidl_generator_c.so
+controlador_mesas: /opt/ros/jazzy/lib/libunique_identifier_msgs__rosidl_typesupport_c.so
+controlador_mesas: /opt/ros/jazzy/lib/libunique_identifier_msgs__rosidl_generator_c.so
+controlador_mesas: /usr/lib/x86_64-linux-gnu/liborocos-kdl.so
+controlador_mesas: /opt/ros/jazzy/lib/libstd_srvs__rosidl_typesupport_c.so
+controlador_mesas: /opt/ros/jazzy/lib/libstd_srvs__rosidl_generator_c.so
+controlador_mesas: /opt/ros/jazzy/lib/libservice_msgs__rosidl_typesupport_fastrtps_c.so
+controlador_mesas: /opt/ros/jazzy/lib/libservice_msgs__rosidl_typesupport_fastrtps_cpp.so
+controlador_mesas: /opt/ros/jazzy/lib/libservice_msgs__rosidl_typesupport_introspection_c.so
+controlador_mesas: /opt/ros/jazzy/lib/libservice_msgs__rosidl_typesupport_introspection_cpp.so
+controlador_mesas: /opt/ros/jazzy/lib/libservice_msgs__rosidl_typesupport_cpp.so
 controlador_mesas: /opt/ros/jazzy/lib/libbuiltin_interfaces__rosidl_typesupport_fastrtps_c.so
 controlador_mesas: /opt/ros/jazzy/lib/librosidl_typesupport_fastrtps_c.so
 controlador_mesas: /opt/ros/jazzy/lib/libbuiltin_interfaces__rosidl_typesupport_introspection_c.so
@@ -220,13 +231,10 @@ controlador_mesas: /opt/ros/jazzy/lib/libservice_msgs__rosidl_typesupport_c.so
 controlador_mesas: /opt/ros/jazzy/lib/libbuiltin_interfaces__rosidl_typesupport_c.so
 controlador_mesas: /opt/ros/jazzy/lib/libservice_msgs__rosidl_generator_c.so
 controlador_mesas: /opt/ros/jazzy/lib/libbuiltin_interfaces__rosidl_generator_c.so
-controlador_mesas: /opt/ros/jazzy/lib/libunique_identifier_msgs__rosidl_typesupport_c.so
-controlador_mesas: /opt/ros/jazzy/lib/libunique_identifier_msgs__rosidl_generator_c.so
 controlador_mesas: /opt/ros/jazzy/lib/librosidl_typesupport_c.so
 controlador_mesas: /opt/ros/jazzy/lib/librcpputils.so
 controlador_mesas: /opt/ros/jazzy/lib/librosidl_runtime_c.so
 controlador_mesas: /opt/ros/jazzy/lib/librcutils.so
-controlador_mesas: /usr/lib/x86_64-linux-gnu/liborocos-kdl.so
 controlador_mesas: CMakeFiles/controlador_mesas.dir/link.txt
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --bold --progress-dir=/home/daniel/controlador_mesas/build/controlador_mesas/CMakeFiles --progress-num=$(CMAKE_PROGRESS_2) "Linking CXX executable controlador_mesas"
 	$(CMAKE_COMMAND) -E cmake_link_script CMakeFiles/controlador_mesas.dir/link.txt --verbose=$(VERBOSE)

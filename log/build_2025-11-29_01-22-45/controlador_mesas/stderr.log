@@ -1,0 +1,7 @@
+[01m[K/home/daniel/controlador_mesas/src/controlador_mesas.cpp:15:10:[m[K [01;31m[Kfatal error: [m[Kstd_srvs/srv/trigger.hpp: No such file or directory
+   15 | #include [01;31m[K"std_srvs/srv/trigger.hpp"[m[K   // <<< NUEVO para reiniciar nodo
+      |          [01;31m[K^~~~~~~~~~~~~~~~~~~~~~~~~~[m[K
+compilation terminated.
+gmake[2]: *** [CMakeFiles/controlador_mesas.dir/build.make:76: CMakeFiles/controlador_mesas.dir/src/controlador_mesas.cpp.o] Error 1
+gmake[1]: *** [CMakeFiles/Makefile2:137: CMakeFiles/controlador_mesas.dir/all] Error 2
+gmake: *** [Makefile:146: all] Error 2

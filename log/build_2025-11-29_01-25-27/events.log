@@ -1,0 +1,257 @@
+[0.000000] (-) TimerEvent: {}
+[0.000436] (controlador_mesas) JobQueued: {'identifier': 'controlador_mesas', 'dependencies': OrderedDict()}
+[0.000522] (controlador_mesas) JobStarted: {'identifier': 'controlador_mesas'}
+[0.015260] (controlador_mesas) JobProgress: {'identifier': 'controlador_mesas', 'progress': 'cmake'}
+[0.016248] (controlador_mesas) JobProgress: {'identifier': 'controlador_mesas', 'progress': 'build'}
+[0.017205] (controlador_mesas) Command: {'cmd': ['/usr/bin/cmake', '--build', '/home/daniel/controlador_mesas/build/controlador_mesas', '--', '-j4', '-l4'], 'cwd': '/home/daniel/controlador_mesas/build/controlador_mesas', 'env': OrderedDict({'GJS_DEBUG_TOPICS': 'JS ERROR;JS LOG', 'PYTHON_BASIC_REPL': '1', 'LESSOPEN': '| /usr/bin/lesspipe %s', 'USER': 'daniel', 'GZ_CONFIG_PATH': '/opt/ros/jazzy/opt/gz_sim_vendor/share/gz:/opt/ros/jazzy/opt/sdformat_vendor/share/gz:/opt/ros/jazzy/opt/gz_gui_vendor/share/gz:/opt/ros/jazzy/opt/gz_transport_vendor/share/gz:/opt/ros/jazzy/opt/gz_rendering_vendor/share/gz:/opt/ros/jazzy/opt/gz_plugin_vendor/share/gz:/opt/ros/jazzy/opt/gz_fuel_tools_vendor/share/gz:/opt/ros/jazzy/opt/gz_msgs_vendor/share/gz:/opt/ros/jazzy/opt/gz_common_vendor/share/gz:/usr/share/gz', 'XDG_SESSION_TYPE': 'wayland', 'GIT_ASKPASS': '/usr/share/code/resources/app/extensions/git/dist/askpass.sh', 'CLUTTER_DISABLE_MIPMAPPED_TEXT': '1', 'SHLVL': '1', 'LD_LIBRARY_PATH': '/home/daniel/diff_drive_controller/diff_drive_controller/install/diff_drive_controller/lib:/home/daniel/interfaz_hardware_omni_v1/install/lib:/home/daniel/diff_drive_controller/diff_drive_controller/install/diff_drive_controller/lib:/home/daniel/interfaz_hardware_omni_v1/install/lib:/home/daniel/diff_drive_controller/diff_drive_controller/install/diff_drive_controller/lib:/home/daniel/omni_4wd_controller/install/omni_4wd_controller/lib:/home/daniel/interfaz_hardware_omni_v1/install/interfaz_hardware_omni_v1/lib:/opt/ros/jazzy/opt/gz_sim_vendor/lib:/opt/ros/jazzy/opt/gz_sensors_vendor/lib:/opt/ros/jazzy/opt/gz_physics_vendor/lib:/opt/ros/jazzy/opt/sdformat_vendor/lib:/opt/ros/jazzy/opt/rviz_ogre_vendor/lib:/opt/ros/jazzy/lib/x86_64-linux-gnu:/opt/ros/jazzy/opt/gz_gui_vendor/lib:/opt/ros/jazzy/opt/gz_transport_vendor/lib:/opt/ros/jazzy/opt/gz_rendering_vendor/lib:/opt/ros/jazzy/opt/gz_plugin_vendor/lib:/opt/ros/jazzy/opt/gz_fuel_tools_vendor/lib:/opt/ros/jazzy/opt/gz_msgs_vendor/lib:/opt/ros/jazzy/opt/gz_common_vendor/lib:/opt/ros/jazzy/opt/gz_math_vendor/lib:/opt/ros/jazzy/opt/gz_utils_vendor/lib:/opt/ros/jazzy/opt/gz_tools_vendor/lib:/opt/ros/jazzy/opt/gz_ogre_next_vendor/lib:/opt/ros/jazzy/opt/gz_dartsim_vendor/lib:/opt/ros/jazzy/opt/gz_cmake_vendor/lib:/opt/ros/jazzy/lib', 'HOME': '/home/daniel', 'CHROME_DESKTOP': 'code.desktop', 'TERM_PROGRAM_VERSION': '1.105.1', 'DESKTOP_SESSION': 'ubuntu', 'GIO_LAUNCHED_DESKTOP_FILE': '/usr/share/applications/code.desktop', 'ROS_PYTHON_VERSION': '3', 'GNOME_SHELL_SESSION_MODE': 'ubuntu', 'GTK_MODULES': 'gail:atk-bridge', 'VSCODE_GIT_ASKPASS_MAIN': '/usr/share/code/resources/app/extensions/git/dist/askpass-main.js', 'VSCODE_GIT_ASKPASS_NODE': '/usr/share/code/code', 'MANAGERPID': '2672', 'SYSTEMD_EXEC_PID': '2945', 'IM_CONFIG_CHECK_ENV': '1', 'VSCODE_PYTHON_AUTOACTIVATE_GUARD': '1', 'GSM_SKIP_SSH_AGENT_WORKAROUND': 'true', 'DBUS_SESSION_BUS_ADDRESS': 'unix:path=/run/user/1000/bus', 'COLORTERM': 'truecolor', 'GIO_LAUNCHED_DESKTOP_FILE_PID': '4849', 'DEBUGINFOD_URLS': 'https://debuginfod.ubuntu.com', 'IM_CONFIG_PHASE': '1', 'WAYLAND_DISPLAY': 'wayland-0', 'COLCON_PREFIX_PATH': '/home/daniel/controlador_mesas/install:/home/daniel/diff_drive_controller/diff_drive_controller/install:/home/daniel/omni_4wd_controller/install:/home/daniel/interfaz_hardware_omni_v1/install:/home/daniel/danbot_v1_ws/install:/home/daniel/ros2_ws/install', 'ROS_DISTRO': 'jazzy', 'LOGNAME': 'daniel', 'JOURNAL_STREAM': '9:21252', '_': '/usr/bin/colcon', 'ROS_VERSION': '2', 'MEMORY_PRESSURE_WATCH': '/sys/fs/cgroup/user.slice/user-1000.slice/user@1000.service/session.slice/org.gnome.Shell@wayland.service/memory.pressure', 'XDG_SESSION_CLASS': 'user', 'USERNAME': 'daniel', 'TERM': 'xterm-256color', 'GNOME_DESKTOP_SESSION_ID': 'this-is-deprecated', 'PATH': '/home/daniel/miniconda3/bin:/home/daniel/miniconda3/bin:/opt/ros/jazzy/opt/gz_msgs_vendor/bin:/opt/ros/jazzy/opt/gz_tools_vendor/bin:/opt/ros/jazzy/opt/gz_ogre_next_vendor/bin:/opt/ros/jazzy/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/snap/bin', 'SESSION_MANAGER': 'local/daniel-NucBoxG5:@/tmp/.ICE-unix/2901,unix/daniel-NucBoxG5:/tmp/.ICE-unix/2901', 'INVOCATION_ID': '7f76b79d9bb34ef1ac3c98b28bab2e3c', 'XDG_MENU_PREFIX': 'gnome-', 'GNOME_SETUP_DISPLAY': ':1', 'XDG_RUNTIME_DIR': '/run/user/1000', 'GDK_BACKEND': 'x11', 'DISPLAY': ':0', 'LANG': 'en_US.UTF-8', 'XDG_CURRENT_DESKTOP': 'Unity', 'PYTHONSTARTUP': '/home/daniel/.config/Code/User/workspaceStorage/92165c56f8864d752d527624f33bf0a8/ms-python.python/pythonrc.py', 'XMODIFIERS': '@im=ibus', 'XDG_SESSION_DESKTOP': 'ubuntu', 'XAUTHORITY': '/run/user/1000/.mutter-Xwaylandauth.N1DGG3', 'LS_COLORS': 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=00:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.avif=01;35:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:*~=00;90:*#=00;90:*.bak=00;90:*.crdownload=00;90:*.dpkg-dist=00;90:*.dpkg-new=00;90:*.dpkg-old=00;90:*.dpkg-tmp=00;90:*.old=00;90:*.orig=00;90:*.part=00;90:*.rej=00;90:*.rpmnew=00;90:*.rpmorig=00;90:*.rpmsave=00;90:*.swp=00;90:*.tmp=00;90:*.ucf-dist=00;90:*.ucf-new=00;90:*.ucf-old=00;90:', 'VSCODE_GIT_IPC_HANDLE': '/run/user/1000/vscode-git-00c3a91f35.sock', 'TERM_PROGRAM': 'vscode', 'SSH_AUTH_SOCK': '/run/user/1000/keyring/ssh', 'AMENT_PREFIX_PATH': '/home/daniel/controlador_mesas/install/controlador_mesas:/home/daniel/diff_drive_controller/diff_drive_controller/install/diff_drive_controller:/home/daniel/ros2_ws/install/sllidar_ros2:/home/daniel/omni_4wd_controller/install/omni_4wd_controller:/home/daniel/interfaz_hardware_omni_v1/install/interfaz_hardware_omni_v1:/home/daniel/danbot_v1_ws/install/urdf_robot_v1:/home/daniel/danbot_v1_ws/install/test_ground:/home/daniel/danbot_v1_ws/install/rf2o_laser_odometry:/home/daniel/danbot_v1_ws/install/omni_robot_description:/home/daniel/danbot_v1_ws/install/omni_control:/home/daniel/danbot_v1_ws/install/omni_cartographer:/home/daniel/danbot_v1_ws/install/danbot_v1_ws:/home/daniel/danbot_v1_ws/install/controlador_motores_v2:/home/daniel/danbot_v1_ws/install/controlador_motores_v1:/home/daniel/danbot_v1_ws/install/cinematica_v1:/opt/ros/jazzy', 'ORIGINAL_XDG_CURRENT_DESKTOP': 'ubuntu:GNOME', 'SHELL': '/bin/bash', 'QT_ACCESSIBILITY': '1', 'GDMSESSION': 'ubuntu', 'LESSCLOSE': '/usr/bin/lesspipe %s %s', 'GJS_DEBUG_OUTPUT': 'stderr', 'ROS_AUTOMATIC_DISCOVERY_RANGE': 'SUBNET', 'VSCODE_GIT_ASKPASS_EXTRA_ARGS': '', 'QT_IM_MODULE': 'ibus', 'PWD': '/home/daniel/controlador_mesas/build/controlador_mesas', 'LC_ALL': 'en_US.UTF-8', 'XDG_CONFIG_DIRS': '/etc/xdg/xdg-ubuntu:/etc/xdg', 'XDG_DATA_DIRS': '/usr/share/ubuntu:/usr/share/gnome:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop', 'PYTHONPATH': '/home/daniel/danbot_v1_ws/build/controlador_motores_v2:/home/daniel/danbot_v1_ws/install/controlador_motores_v2/lib/python3.12/site-packages:/home/daniel/danbot_v1_ws/build/controlador_motores_v1:/home/daniel/danbot_v1_ws/install/controlador_motores_v1/lib/python3.12/site-packages:/home/daniel/danbot_v1_ws/build/cinematica_v1:/home/daniel/danbot_v1_ws/install/cinematica_v1/lib/python3.12/site-packages:/opt/ros/jazzy/lib/python3.12/site-packages', 'COLCON': '1', 'MEMORY_PRESSURE_WRITE': 'c29tZSAyMDAwMDAgMjAwMDAwMAA=', 'CMAKE_PREFIX_PATH': '/home/daniel/controlador_mesas/install/controlador_mesas:/home/daniel/diff_drive_controller/diff_drive_controller/install/diff_drive_controller:/home/daniel/ros2_ws/install/sllidar_ros2:/home/daniel/omni_4wd_controller/install/omni_4wd_controller:/home/daniel/interfaz_hardware_omni_v1/install/interfaz_hardware_omni_v1:/home/daniel/danbot_v1_ws/install/urdf_robot_v1:/home/daniel/danbot_v1_ws/install/test_ground:/home/daniel/danbot_v1_ws/install/rf2o_laser_odometry:/home/daniel/danbot_v1_ws/install/omni_robot_description:/home/daniel/danbot_v1_ws/install/omni_control:/home/daniel/danbot_v1_ws/install/omni_cartographer:/home/daniel/danbot_v1_ws/install/danbot_v1_ws:/opt/ros/jazzy/opt/gz_sim_vendor:/opt/ros/jazzy/opt/gz_sensors_vendor:/opt/ros/jazzy/opt/gz_physics_vendor:/opt/ros/jazzy/opt/sdformat_vendor:/opt/ros/jazzy/opt/gz_gui_vendor:/opt/ros/jazzy/opt/gz_transport_vendor:/opt/ros/jazzy/opt/gz_rendering_vendor:/opt/ros/jazzy/opt/gz_plugin_vendor:/opt/ros/jazzy/opt/gz_fuel_tools_vendor:/opt/ros/jazzy/opt/gz_msgs_vendor:/opt/ros/jazzy/opt/gz_common_vendor:/opt/ros/jazzy/opt/gz_math_vendor:/opt/ros/jazzy/opt/gz_utils_vendor:/opt/ros/jazzy/opt/gz_tools_vendor:/opt/ros/jazzy/opt/gz_ogre_next_vendor:/opt/ros/jazzy/opt/gz_dartsim_vendor:/opt/ros/jazzy/opt/gz_cmake_vendor:/home/daniel/danbot_v1_ws/install/controlador_motores_v2:/home/daniel/danbot_v1_ws/install/controlador_motores_v1:/home/daniel/danbot_v1_ws/install/cinematica_v1:/opt/ros/jazzy'}), 'shell': False}
+[0.095407] (controlador_mesas) StdoutLine: {'line': b'[ 50%] \x1b[32mBuilding CXX object CMakeFiles/controlador_mesas.dir/src/controlador_mesas.cpp.o\x1b[0m\n'}
+[0.099419] (-) TimerEvent: {}
+[0.199739] (-) TimerEvent: {}
+[0.300885] (-) TimerEvent: {}
+[0.401266] (-) TimerEvent: {}
+[0.501655] (-) TimerEvent: {}
+[0.601987] (-) TimerEvent: {}
+[0.703056] (-) TimerEvent: {}
+[0.803376] (-) TimerEvent: {}
+[0.903693] (-) TimerEvent: {}
+[1.003998] (-) TimerEvent: {}
+[1.104306] (-) TimerEvent: {}
+[1.204624] (-) TimerEvent: {}
+[1.304943] (-) TimerEvent: {}
+[1.405253] (-) TimerEvent: {}
+[1.505559] (-) TimerEvent: {}
+[1.605868] (-) TimerEvent: {}
+[1.706185] (-) TimerEvent: {}
+[1.806533] (-) TimerEvent: {}
+[1.906876] (-) TimerEvent: {}
+[2.007295] (-) TimerEvent: {}
+[2.107811] (-) TimerEvent: {}
+[2.208246] (-) TimerEvent: {}
+[2.308680] (-) TimerEvent: {}
+[2.409218] (-) TimerEvent: {}
+[2.509892] (-) TimerEvent: {}
+[2.610432] (-) TimerEvent: {}
+[2.710770] (-) TimerEvent: {}
+[2.811086] (-) TimerEvent: {}
+[2.911463] (-) TimerEvent: {}
+[3.011767] (-) TimerEvent: {}
+[3.112080] (-) TimerEvent: {}
+[3.212384] (-) TimerEvent: {}
+[3.312722] (-) TimerEvent: {}
+[3.413105] (-) TimerEvent: {}
+[3.513458] (-) TimerEvent: {}
+[3.613778] (-) TimerEvent: {}
+[3.714128] (-) TimerEvent: {}
+[3.814655] (-) TimerEvent: {}
+[3.914966] (-) TimerEvent: {}
+[4.015289] (-) TimerEvent: {}
+[4.115639] (-) TimerEvent: {}
+[4.215983] (-) TimerEvent: {}
+[4.316294] (-) TimerEvent: {}
+[4.416632] (-) TimerEvent: {}
+[4.517025] (-) TimerEvent: {}
+[4.617525] (-) TimerEvent: {}
+[4.717857] (-) TimerEvent: {}
+[4.818211] (-) TimerEvent: {}
+[4.918585] (-) TimerEvent: {}
+[5.018944] (-) TimerEvent: {}
+[5.119250] (-) TimerEvent: {}
+[5.219520] (-) TimerEvent: {}
+[5.319832] (-) TimerEvent: {}
+[5.420506] (-) TimerEvent: {}
+[5.520827] (-) TimerEvent: {}
+[5.623721] (-) TimerEvent: {}
+[5.724077] (-) TimerEvent: {}
+[5.824368] (-) TimerEvent: {}
+[5.924676] (-) TimerEvent: {}
+[6.024985] (-) TimerEvent: {}
+[6.125323] (-) TimerEvent: {}
+[6.225634] (-) TimerEvent: {}
+[6.325953] (-) TimerEvent: {}
+[6.426257] (-) TimerEvent: {}
+[6.526523] (-) TimerEvent: {}
+[6.626831] (-) TimerEvent: {}
+[6.727139] (-) TimerEvent: {}
+[6.827464] (-) TimerEvent: {}
+[6.928014] (-) TimerEvent: {}
+[7.028754] (-) TimerEvent: {}
+[7.129080] (-) TimerEvent: {}
+[7.229388] (-) TimerEvent: {}
+[7.329714] (-) TimerEvent: {}
+[7.430021] (-) TimerEvent: {}
+[7.530371] (-) TimerEvent: {}
+[7.630712] (-) TimerEvent: {}
+[7.731017] (-) TimerEvent: {}
+[7.831327] (-) TimerEvent: {}
+[7.931642] (-) TimerEvent: {}
+[8.031972] (-) TimerEvent: {}
+[8.132308] (-) TimerEvent: {}
+[8.232618] (-) TimerEvent: {}
+[8.332926] (-) TimerEvent: {}
+[8.433257] (-) TimerEvent: {}
+[8.534240] (-) TimerEvent: {}
+[8.634582] (-) TimerEvent: {}
+[8.734928] (-) TimerEvent: {}
+[8.835245] (-) TimerEvent: {}
+[8.935595] (-) TimerEvent: {}
+[9.035901] (-) TimerEvent: {}
+[9.136192] (-) TimerEvent: {}
+[9.236507] (-) TimerEvent: {}
+[9.336811] (-) TimerEvent: {}
+[9.437111] (-) TimerEvent: {}
+[9.537419] (-) TimerEvent: {}
+[9.637739] (-) TimerEvent: {}
+[9.738171] (-) TimerEvent: {}
+[9.838520] (-) TimerEvent: {}
+[9.938828] (-) TimerEvent: {}
+[10.039135] (-) TimerEvent: {}
+[10.139454] (-) TimerEvent: {}
+[10.239759] (-) TimerEvent: {}
+[10.340032] (-) TimerEvent: {}
+[10.440454] (-) TimerEvent: {}
+[10.540902] (-) TimerEvent: {}
+[10.641239] (-) TimerEvent: {}
+[10.741523] (-) TimerEvent: {}
+[10.841827] (-) TimerEvent: {}
+[10.942189] (-) TimerEvent: {}
+[11.042502] (-) TimerEvent: {}
+[11.142855] (-) TimerEvent: {}
+[11.243168] (-) TimerEvent: {}
+[11.343510] (-) TimerEvent: {}
+[11.443829] (-) TimerEvent: {}
+[11.544146] (-) TimerEvent: {}
+[11.644527] (-) TimerEvent: {}
+[11.744852] (-) TimerEvent: {}
+[11.845169] (-) TimerEvent: {}
+[11.945548] (-) TimerEvent: {}
+[12.045870] (-) TimerEvent: {}
+[12.146177] (-) TimerEvent: {}
+[12.246513] (-) TimerEvent: {}
+[12.346811] (-) TimerEvent: {}
+[12.447094] (-) TimerEvent: {}
+[12.547398] (-) TimerEvent: {}
+[12.647736] (-) TimerEvent: {}
+[12.748069] (-) TimerEvent: {}
+[12.848412] (-) TimerEvent: {}
+[12.948793] (-) TimerEvent: {}
+[13.049123] (-) TimerEvent: {}
+[13.149443] (-) TimerEvent: {}
+[13.249885] (-) TimerEvent: {}
+[13.350545] (-) TimerEvent: {}
+[13.450931] (-) TimerEvent: {}
+[13.551255] (-) TimerEvent: {}
+[13.651553] (-) TimerEvent: {}
+[13.752045] (-) TimerEvent: {}
+[13.852406] (-) TimerEvent: {}
+[13.952732] (-) TimerEvent: {}
+[14.053038] (-) TimerEvent: {}
+[14.153388] (-) TimerEvent: {}
+[14.253896] (-) TimerEvent: {}
+[14.354186] (-) TimerEvent: {}
+[14.454486] (-) TimerEvent: {}
+[14.555006] (-) TimerEvent: {}
+[14.655312] (-) TimerEvent: {}
+[14.755658] (-) TimerEvent: {}
+[14.855958] (-) TimerEvent: {}
+[14.956525] (-) TimerEvent: {}
+[15.056900] (-) TimerEvent: {}
+[15.157319] (-) TimerEvent: {}
+[15.257674] (-) TimerEvent: {}
+[15.357971] (-) TimerEvent: {}
+[15.458264] (-) TimerEvent: {}
+[15.558536] (-) TimerEvent: {}
+[15.659296] (-) TimerEvent: {}
+[15.760300] (-) TimerEvent: {}
+[15.860627] (-) TimerEvent: {}
+[15.961537] (-) TimerEvent: {}
+[16.061965] (-) TimerEvent: {}
+[16.162426] (-) TimerEvent: {}
+[16.262794] (-) TimerEvent: {}
+[16.363150] (-) TimerEvent: {}
+[16.463516] (-) TimerEvent: {}
+[16.564149] (-) TimerEvent: {}
+[16.664653] (-) TimerEvent: {}
+[16.765006] (-) TimerEvent: {}
+[16.865344] (-) TimerEvent: {}
+[16.965764] (-) TimerEvent: {}
+[17.067709] (-) TimerEvent: {}
+[17.169599] (-) TimerEvent: {}
+[17.271297] (-) TimerEvent: {}
+[17.371642] (-) TimerEvent: {}
+[17.474230] (-) TimerEvent: {}
+[17.576838] (-) TimerEvent: {}
+[17.677205] (-) TimerEvent: {}
+[17.777530] (-) TimerEvent: {}
+[17.877944] (-) TimerEvent: {}
+[17.978286] (-) TimerEvent: {}
+[18.078594] (-) TimerEvent: {}
+[18.178900] (-) TimerEvent: {}
+[18.279202] (-) TimerEvent: {}
+[18.379533] (-) TimerEvent: {}
+[18.479833] (-) TimerEvent: {}
+[18.580184] (-) TimerEvent: {}
+[18.680505] (-) TimerEvent: {}
+[18.780831] (-) TimerEvent: {}
+[18.881166] (-) TimerEvent: {}
+[18.981530] (-) TimerEvent: {}
+[19.081832] (-) TimerEvent: {}
+[19.182118] (-) TimerEvent: {}
+[19.282409] (-) TimerEvent: {}
+[19.382707] (-) TimerEvent: {}
+[19.483022] (-) TimerEvent: {}
+[19.583355] (-) TimerEvent: {}
+[19.684213] (-) TimerEvent: {}
+[19.784514] (-) TimerEvent: {}
+[19.884851] (-) TimerEvent: {}
+[19.985186] (-) TimerEvent: {}
+[20.085677] (-) TimerEvent: {}
+[20.185974] (-) TimerEvent: {}
+[20.286300] (-) TimerEvent: {}
+[20.386606] (-) TimerEvent: {}
+[20.486900] (-) TimerEvent: {}
+[20.587200] (-) TimerEvent: {}
+[20.687573] (-) TimerEvent: {}
+[20.787923] (-) TimerEvent: {}
+[20.889032] (-) TimerEvent: {}
+[20.989369] (-) TimerEvent: {}
+[21.089681] (-) TimerEvent: {}
+[21.190021] (-) TimerEvent: {}
+[21.290368] (-) TimerEvent: {}
+[21.372175] (controlador_mesas) StdoutLine: {'line': b'[100%] \x1b[32m\x1b[1mLinking CXX executable controlador_mesas\x1b[0m\n'}
+[21.390486] (-) TimerEvent: {}
+[21.490793] (-) TimerEvent: {}
+[21.591141] (-) TimerEvent: {}
+[21.691568] (-) TimerEvent: {}
+[21.792054] (-) TimerEvent: {}
+[21.893442] (-) TimerEvent: {}
+[21.994923] (-) TimerEvent: {}
+[22.095402] (-) TimerEvent: {}
+[22.195795] (-) TimerEvent: {}
+[22.296142] (-) TimerEvent: {}
+[22.396489] (-) TimerEvent: {}
+[22.496809] (-) TimerEvent: {}
+[22.512721] (controlador_mesas) StdoutLine: {'line': b'[100%] Built target controlador_mesas\n'}
+[22.526765] (controlador_mesas) CommandEnded: {'returncode': 0}
+[22.527462] (controlador_mesas) JobProgress: {'identifier': 'controlador_mesas', 'progress': 'install'}
+[22.538349] (controlador_mesas) Command: {'cmd': ['/usr/bin/cmake', '--install', '/home/daniel/controlador_mesas/build/controlador_mesas'], 'cwd': '/home/daniel/controlador_mesas/build/controlador_mesas', 'env': OrderedDict({'GJS_DEBUG_TOPICS': 'JS ERROR;JS LOG', 'PYTHON_BASIC_REPL': '1', 'LESSOPEN': '| /usr/bin/lesspipe %s', 'USER': 'daniel', 'GZ_CONFIG_PATH': '/opt/ros/jazzy/opt/gz_sim_vendor/share/gz:/opt/ros/jazzy/opt/sdformat_vendor/share/gz:/opt/ros/jazzy/opt/gz_gui_vendor/share/gz:/opt/ros/jazzy/opt/gz_transport_vendor/share/gz:/opt/ros/jazzy/opt/gz_rendering_vendor/share/gz:/opt/ros/jazzy/opt/gz_plugin_vendor/share/gz:/opt/ros/jazzy/opt/gz_fuel_tools_vendor/share/gz:/opt/ros/jazzy/opt/gz_msgs_vendor/share/gz:/opt/ros/jazzy/opt/gz_common_vendor/share/gz:/usr/share/gz', 'XDG_SESSION_TYPE': 'wayland', 'GIT_ASKPASS': '/usr/share/code/resources/app/extensions/git/dist/askpass.sh', 'CLUTTER_DISABLE_MIPMAPPED_TEXT': '1', 'SHLVL': '1', 'LD_LIBRARY_PATH': '/home/daniel/diff_drive_controller/diff_drive_controller/install/diff_drive_controller/lib:/home/daniel/interfaz_hardware_omni_v1/install/lib:/home/daniel/diff_drive_controller/diff_drive_controller/install/diff_drive_controller/lib:/home/daniel/interfaz_hardware_omni_v1/install/lib:/home/daniel/diff_drive_controller/diff_drive_controller/install/diff_drive_controller/lib:/home/daniel/omni_4wd_controller/install/omni_4wd_controller/lib:/home/daniel/interfaz_hardware_omni_v1/install/interfaz_hardware_omni_v1/lib:/opt/ros/jazzy/opt/gz_sim_vendor/lib:/opt/ros/jazzy/opt/gz_sensors_vendor/lib:/opt/ros/jazzy/opt/gz_physics_vendor/lib:/opt/ros/jazzy/opt/sdformat_vendor/lib:/opt/ros/jazzy/opt/rviz_ogre_vendor/lib:/opt/ros/jazzy/lib/x86_64-linux-gnu:/opt/ros/jazzy/opt/gz_gui_vendor/lib:/opt/ros/jazzy/opt/gz_transport_vendor/lib:/opt/ros/jazzy/opt/gz_rendering_vendor/lib:/opt/ros/jazzy/opt/gz_plugin_vendor/lib:/opt/ros/jazzy/opt/gz_fuel_tools_vendor/lib:/opt/ros/jazzy/opt/gz_msgs_vendor/lib:/opt/ros/jazzy/opt/gz_common_vendor/lib:/opt/ros/jazzy/opt/gz_math_vendor/lib:/opt/ros/jazzy/opt/gz_utils_vendor/lib:/opt/ros/jazzy/opt/gz_tools_vendor/lib:/opt/ros/jazzy/opt/gz_ogre_next_vendor/lib:/opt/ros/jazzy/opt/gz_dartsim_vendor/lib:/opt/ros/jazzy/opt/gz_cmake_vendor/lib:/opt/ros/jazzy/lib', 'HOME': '/home/daniel', 'CHROME_DESKTOP': 'code.desktop', 'TERM_PROGRAM_VERSION': '1.105.1', 'DESKTOP_SESSION': 'ubuntu', 'GIO_LAUNCHED_DESKTOP_FILE': '/usr/share/applications/code.desktop', 'ROS_PYTHON_VERSION': '3', 'GNOME_SHELL_SESSION_MODE': 'ubuntu', 'GTK_MODULES': 'gail:atk-bridge', 'VSCODE_GIT_ASKPASS_MAIN': '/usr/share/code/resources/app/extensions/git/dist/askpass-main.js', 'VSCODE_GIT_ASKPASS_NODE': '/usr/share/code/code', 'MANAGERPID': '2672', 'SYSTEMD_EXEC_PID': '2945', 'IM_CONFIG_CHECK_ENV': '1', 'VSCODE_PYTHON_AUTOACTIVATE_GUARD': '1', 'GSM_SKIP_SSH_AGENT_WORKAROUND': 'true', 'DBUS_SESSION_BUS_ADDRESS': 'unix:path=/run/user/1000/bus', 'COLORTERM': 'truecolor', 'GIO_LAUNCHED_DESKTOP_FILE_PID': '4849', 'DEBUGINFOD_URLS': 'https://debuginfod.ubuntu.com', 'IM_CONFIG_PHASE': '1', 'WAYLAND_DISPLAY': 'wayland-0', 'COLCON_PREFIX_PATH': '/home/daniel/controlador_mesas/install:/home/daniel/diff_drive_controller/diff_drive_controller/install:/home/daniel/omni_4wd_controller/install:/home/daniel/interfaz_hardware_omni_v1/install:/home/daniel/danbot_v1_ws/install:/home/daniel/ros2_ws/install', 'ROS_DISTRO': 'jazzy', 'LOGNAME': 'daniel', 'JOURNAL_STREAM': '9:21252', '_': '/usr/bin/colcon', 'ROS_VERSION': '2', 'MEMORY_PRESSURE_WATCH': '/sys/fs/cgroup/user.slice/user-1000.slice/user@1000.service/session.slice/org.gnome.Shell@wayland.service/memory.pressure', 'XDG_SESSION_CLASS': 'user', 'USERNAME': 'daniel', 'TERM': 'xterm-256color', 'GNOME_DESKTOP_SESSION_ID': 'this-is-deprecated', 'PATH': '/home/daniel/miniconda3/bin:/home/daniel/miniconda3/bin:/opt/ros/jazzy/opt/gz_msgs_vendor/bin:/opt/ros/jazzy/opt/gz_tools_vendor/bin:/opt/ros/jazzy/opt/gz_ogre_next_vendor/bin:/opt/ros/jazzy/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/snap/bin', 'SESSION_MANAGER': 'local/daniel-NucBoxG5:@/tmp/.ICE-unix/2901,unix/daniel-NucBoxG5:/tmp/.ICE-unix/2901', 'INVOCATION_ID': '7f76b79d9bb34ef1ac3c98b28bab2e3c', 'XDG_MENU_PREFIX': 'gnome-', 'GNOME_SETUP_DISPLAY': ':1', 'XDG_RUNTIME_DIR': '/run/user/1000', 'GDK_BACKEND': 'x11', 'DISPLAY': ':0', 'LANG': 'en_US.UTF-8', 'XDG_CURRENT_DESKTOP': 'Unity', 'PYTHONSTARTUP': '/home/daniel/.config/Code/User/workspaceStorage/92165c56f8864d752d527624f33bf0a8/ms-python.python/pythonrc.py', 'XMODIFIERS': '@im=ibus', 'XDG_SESSION_DESKTOP': 'ubuntu', 'XAUTHORITY': '/run/user/1000/.mutter-Xwaylandauth.N1DGG3', 'LS_COLORS': 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=00:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.avif=01;35:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:*~=00;90:*#=00;90:*.bak=00;90:*.crdownload=00;90:*.dpkg-dist=00;90:*.dpkg-new=00;90:*.dpkg-old=00;90:*.dpkg-tmp=00;90:*.old=00;90:*.orig=00;90:*.part=00;90:*.rej=00;90:*.rpmnew=00;90:*.rpmorig=00;90:*.rpmsave=00;90:*.swp=00;90:*.tmp=00;90:*.ucf-dist=00;90:*.ucf-new=00;90:*.ucf-old=00;90:', 'VSCODE_GIT_IPC_HANDLE': '/run/user/1000/vscode-git-00c3a91f35.sock', 'TERM_PROGRAM': 'vscode', 'SSH_AUTH_SOCK': '/run/user/1000/keyring/ssh', 'AMENT_PREFIX_PATH': '/home/daniel/controlador_mesas/install/controlador_mesas:/home/daniel/diff_drive_controller/diff_drive_controller/install/diff_drive_controller:/home/daniel/ros2_ws/install/sllidar_ros2:/home/daniel/omni_4wd_controller/install/omni_4wd_controller:/home/daniel/interfaz_hardware_omni_v1/install/interfaz_hardware_omni_v1:/home/daniel/danbot_v1_ws/install/urdf_robot_v1:/home/daniel/danbot_v1_ws/install/test_ground:/home/daniel/danbot_v1_ws/install/rf2o_laser_odometry:/home/daniel/danbot_v1_ws/install/omni_robot_description:/home/daniel/danbot_v1_ws/install/omni_control:/home/daniel/danbot_v1_ws/install/omni_cartographer:/home/daniel/danbot_v1_ws/install/danbot_v1_ws:/home/daniel/danbot_v1_ws/install/controlador_motores_v2:/home/daniel/danbot_v1_ws/install/controlador_motores_v1:/home/daniel/danbot_v1_ws/install/cinematica_v1:/opt/ros/jazzy', 'ORIGINAL_XDG_CURRENT_DESKTOP': 'ubuntu:GNOME', 'SHELL': '/bin/bash', 'QT_ACCESSIBILITY': '1', 'GDMSESSION': 'ubuntu', 'LESSCLOSE': '/usr/bin/lesspipe %s %s', 'GJS_DEBUG_OUTPUT': 'stderr', 'ROS_AUTOMATIC_DISCOVERY_RANGE': 'SUBNET', 'VSCODE_GIT_ASKPASS_EXTRA_ARGS': '', 'QT_IM_MODULE': 'ibus', 'PWD': '/home/daniel/controlador_mesas/build/controlador_mesas', 'LC_ALL': 'en_US.UTF-8', 'XDG_CONFIG_DIRS': '/etc/xdg/xdg-ubuntu:/etc/xdg', 'XDG_DATA_DIRS': '/usr/share/ubuntu:/usr/share/gnome:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop', 'PYTHONPATH': '/home/daniel/danbot_v1_ws/build/controlador_motores_v2:/home/daniel/danbot_v1_ws/install/controlador_motores_v2/lib/python3.12/site-packages:/home/daniel/danbot_v1_ws/build/controlador_motores_v1:/home/daniel/danbot_v1_ws/install/controlador_motores_v1/lib/python3.12/site-packages:/home/daniel/danbot_v1_ws/build/cinematica_v1:/home/daniel/danbot_v1_ws/install/cinematica_v1/lib/python3.12/site-packages:/opt/ros/jazzy/lib/python3.12/site-packages', 'COLCON': '1', 'MEMORY_PRESSURE_WRITE': 'c29tZSAyMDAwMDAgMjAwMDAwMAA=', 'CMAKE_PREFIX_PATH': '/home/daniel/controlador_mesas/install/controlador_mesas:/home/daniel/diff_drive_controller/diff_drive_controller/install/diff_drive_controller:/home/daniel/ros2_ws/install/sllidar_ros2:/home/daniel/omni_4wd_controller/install/omni_4wd_controller:/home/daniel/interfaz_hardware_omni_v1/install/interfaz_hardware_omni_v1:/home/daniel/danbot_v1_ws/install/urdf_robot_v1:/home/daniel/danbot_v1_ws/install/test_ground:/home/daniel/danbot_v1_ws/install/rf2o_laser_odometry:/home/daniel/danbot_v1_ws/install/omni_robot_description:/home/daniel/danbot_v1_ws/install/omni_control:/home/daniel/danbot_v1_ws/install/omni_cartographer:/home/daniel/danbot_v1_ws/install/danbot_v1_ws:/opt/ros/jazzy/opt/gz_sim_vendor:/opt/ros/jazzy/opt/gz_sensors_vendor:/opt/ros/jazzy/opt/gz_physics_vendor:/opt/ros/jazzy/opt/sdformat_vendor:/opt/ros/jazzy/opt/gz_gui_vendor:/opt/ros/jazzy/opt/gz_transport_vendor:/opt/ros/jazzy/opt/gz_rendering_vendor:/opt/ros/jazzy/opt/gz_plugin_vendor:/opt/ros/jazzy/opt/gz_fuel_tools_vendor:/opt/ros/jazzy/opt/gz_msgs_vendor:/opt/ros/jazzy/opt/gz_common_vendor:/opt/ros/jazzy/opt/gz_math_vendor:/opt/ros/jazzy/opt/gz_utils_vendor:/opt/ros/jazzy/opt/gz_tools_vendor:/opt/ros/jazzy/opt/gz_ogre_next_vendor:/opt/ros/jazzy/opt/gz_dartsim_vendor:/opt/ros/jazzy/opt/gz_cmake_vendor:/home/daniel/danbot_v1_ws/install/controlador_motores_v2:/home/daniel/danbot_v1_ws/install/controlador_motores_v1:/home/daniel/danbot_v1_ws/install/cinematica_v1:/opt/ros/jazzy'}), 'shell': False}
+[22.548253] (controlador_mesas) StdoutLine: {'line': b'-- Install configuration: ""\n'}
+[22.548684] (controlador_mesas) StdoutLine: {'line': b'-- Execute custom install script\n'}
+[22.549038] (controlador_mesas) StdoutLine: {'line': b'-- Up-to-date symlink: /home/daniel/controlador_mesas/install/controlador_mesas/lib/controlador_mesas/controlador_mesas\n'}
+[22.549634] (controlador_mesas) StdoutLine: {'line': b'-- Up-to-date symlink: /home/daniel/controlador_mesas/install/controlador_mesas/share/ament_index/resource_index/package_run_dependencies/controlador_mesas\n'}
+[22.549885] (controlador_mesas) StdoutLine: {'line': b'-- Up-to-date symlink: /home/daniel/controlador_mesas/install/controlador_mesas/share/ament_index/resource_index/parent_prefix_path/controlador_mesas\n'}
+[22.550091] (controlador_mesas) StdoutLine: {'line': b'-- Up-to-date symlink: /home/daniel/controlador_mesas/install/controlador_mesas/share/controlador_mesas/environment/ament_prefix_path.sh\n'}
+[22.550276] (controlador_mesas) StdoutLine: {'line': b'-- Up-to-date symlink: /home/daniel/controlador_mesas/install/controlador_mesas/share/controlador_mesas/environment/ament_prefix_path.dsv\n'}
+[22.550487] (controlador_mesas) StdoutLine: {'line': b'-- Up-to-date symlink: /home/daniel/controlador_mesas/install/controlador_mesas/share/controlador_mesas/environment/path.sh\n'}
+[22.550660] (controlador_mesas) StdoutLine: {'line': b'-- Up-to-date symlink: /home/daniel/controlador_mesas/install/controlador_mesas/share/controlador_mesas/environment/path.dsv\n'}
+[22.550825] (controlador_mesas) StdoutLine: {'line': b'-- Up-to-date symlink: /home/daniel/controlador_mesas/install/controlador_mesas/share/controlador_mesas/local_setup.bash\n'}
+[22.550980] (controlador_mesas) StdoutLine: {'line': b'-- Up-to-date symlink: /home/daniel/controlador_mesas/install/controlador_mesas/share/controlador_mesas/local_setup.sh\n'}
+[22.551139] (controlador_mesas) StdoutLine: {'line': b'-- Up-to-date symlink: /home/daniel/controlador_mesas/install/controlador_mesas/share/controlador_mesas/local_setup.zsh\n'}
+[22.551302] (controlador_mesas) StdoutLine: {'line': b'-- Up-to-date symlink: /home/daniel/controlador_mesas/install/controlador_mesas/share/controlador_mesas/local_setup.dsv\n'}
+[22.551432] (controlador_mesas) StdoutLine: {'line': b'-- Symlinking: /home/daniel/controlador_mesas/install/controlador_mesas/share/controlador_mesas/package.dsv\n'}
+[22.564253] (controlador_mesas) StdoutLine: {'line': b'-- Up-to-date symlink: /home/daniel/controlador_mesas/install/controlador_mesas/share/ament_index/resource_index/packages/controlador_mesas\n'}
+[22.564514] (controlador_mesas) StdoutLine: {'line': b'-- Up-to-date symlink: /home/daniel/controlador_mesas/install/controlador_mesas/share/controlador_mesas/cmake/controlador_mesasConfig.cmake\n'}
+[22.565185] (controlador_mesas) StdoutLine: {'line': b'-- Up-to-date symlink: /home/daniel/controlador_mesas/install/controlador_mesas/share/controlador_mesas/cmake/controlador_mesasConfig-version.cmake\n'}
+[22.565839] (controlador_mesas) StdoutLine: {'line': b'-- Up-to-date symlink: /home/daniel/controlador_mesas/install/controlador_mesas/share/controlador_mesas/package.xml\n'}
+[22.567087] (controlador_mesas) CommandEnded: {'returncode': 0}
+[22.586295] (controlador_mesas) JobEnded: {'identifier': 'controlador_mesas', 'rc': 0}
+[22.587207] (-) EventReactorShutdown: {}

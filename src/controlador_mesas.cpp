@@ -27,10 +27,16 @@ public:
     using NavigateToPose = nav2_msgs::action::NavigateToPose;
     using GoalHandleNav = rclcpp_action::ClientGoalHandle<NavigateToPose>;
 
+    // -------------------------
+    // TOLERANCIAS CONFIGURABLES
+    // -------------------------
     const double TOLERANCIA_POS = 0.25;
     const double TOLERANCIA_ANG = 0.20;
     const double TIEMPO_ESTABILIDAD = 1.5;
     const double TIMEOUT_NAV = 50.0;
+    const double TIMEOUT_VALIDACION = 8.0;
+    const double REINICIO_MOVIMIENTO = 0.15; // 15 cm
+    const double REINICIO_YAW = 0.25;
 
     enum State {
         IDLE,
@@ -39,11 +45,15 @@ public:
         ERROR
     };
 
-    ControladorMesas() : Node("controlador_mesas") 
+    ControladorMesas() : Node("controlador_mesas")
     {
+        // TF
         tf_buffer_   = std::make_shared<tf2_ros::Buffer>(this->get_clock());
         tf_listener_ = std::make_shared<tf2_ros::TransformListener>(*tf_buffer_);
 
+        // ---------------------------
+        // Publishers
+        // ---------------------------
         pub_estado_ = this->create_publisher<std_msgs::msg::String>(
             "controlador_mesas/estado", 10);
 
@@ -62,7 +72,6 @@ public:
         pub_distancia_objetivo_ = this->create_publisher<std_msgs::msg::Float32>(
             "controlador_mesas/distancia_objetivo", 10);
 
-        // --- NUEVOS 4 YAW outputs ---
         pub_yaw_odom_ = this->create_publisher<std_msgs::msg::Float32>(
             "controlador_mesas/yaw_odom", 10);
 
@@ -75,6 +84,15 @@ public:
         pub_yaw_diff_ = this->create_publisher<std_msgs::msg::Float32>(
             "controlador_mesas/yaw_diff", 10);
 
+        pub_validacion_ = this->create_publisher<std_msgs::msg::String>(
+            "controlador_mesas/validacion_estado", 10);
+
+        pub_objetivos_descartados_ = this->create_publisher<std_msgs::msg::Float32>(
+            "controlador_mesas/objetivos_descartados", 10);
+
+        // ---------------------------
+        // Suscripciones
+        // ---------------------------
         sub_odom_ = this->create_subscription<nav_msgs::msg::Odometry>(
             "/odom", 50, std::bind(&ControladorMesas::callbackOdom, this, _1));
 
@@ -82,12 +100,19 @@ public:
             "entradas_mesas", 10, std::bind(&ControladorMesas::callbackEntradaMesa, this, _1));
 
         sub_limpiar_ = this->create_subscription<std_msgs::msg::String>(
-            "controlador_mesas/limpiar_cola", 10, std::bind(&ControladorMesas::callbackLimpiarCola, this, _1));
+            "controlador_mesas/limpiar_cola", 10,
+            std::bind(&ControladorMesas::callbackLimpiarCola, this, _1));
 
         sub_timeout_ = this->create_subscription<std_msgs::msg::String>(
             "controlador_mesas/timeout_control", 10,
             std::bind(&ControladorMesas::callbackTimeoutControl, this, _1));
 
+        // NUEVO: REINICIO SEGURO
+        sub_reiniciar_ = this->create_subscription<std_msgs::msg::String>(
+            "controlador_mesas/reiniciar", 10,
+            std::bind(&ControladorMesas::callbackReiniciar, this, _1));
+
+        // Nav2 client
         nav_client_ = rclcpp_action::create_client<NavigateToPose>(
             this, "navigate_to_pose");
 
@@ -102,10 +127,15 @@ private:
     State state_;
     std::queue<geometry_msgs::msg::PoseStamped> cola_;
     nav_msgs::msg::Odometry ultima_odom_;
+
     rclcpp::Time start_nav_time_;
     rclcpp::Time odom_stable_start_;
+    rclcpp::Time inicio_validacion_odom_;
+
     bool odom_stable_ = false;
     bool timeout_habilitado_ = false;
+
+    int objetivos_descartados_ = 0;
 
     // TF
     std::shared_ptr<tf2_ros::Buffer> tf_buffer_;
@@ -115,28 +145,28 @@ private:
     rclcpp::Publisher<std_msgs::msg::String>::SharedPtr pub_estado_;
     rclcpp::Publisher<std_msgs::msg::String>::SharedPtr pub_cola_actual_;
     rclcpp::Publisher<std_msgs::msg::String>::SharedPtr pub_listado_colas_;
-
     rclcpp::Publisher<geometry_msgs::msg::PoseStamped>::SharedPtr pub_odom_recibida_;
     rclcpp::Publisher<geometry_msgs::msg::PoseStamped>::SharedPtr pub_odom_mapa_;
     rclcpp::Publisher<std_msgs::msg::Float32>::SharedPtr pub_distancia_objetivo_;
-
-    // NUEVOS publishers de yaw
     rclcpp::Publisher<std_msgs::msg::Float32>::SharedPtr pub_yaw_odom_;
     rclcpp::Publisher<std_msgs::msg::Float32>::SharedPtr pub_yaw_mapa_;
     rclcpp::Publisher<std_msgs::msg::Float32>::SharedPtr pub_yaw_objetivo_;
     rclcpp::Publisher<std_msgs::msg::Float32>::SharedPtr pub_yaw_diff_;
+    rclcpp::Publisher<std_msgs::msg::String>::SharedPtr pub_validacion_;
+    rclcpp::Publisher<std_msgs::msg::Float32>::SharedPtr pub_objetivos_descartados_;
 
     // Subs
     rclcpp::Subscription<nav_msgs::msg::Odometry>::SharedPtr sub_odom_;
     rclcpp::Subscription<geometry_msgs::msg::PoseStamped>::SharedPtr sub_mesas_;
     rclcpp::Subscription<std_msgs::msg::String>::SharedPtr sub_limpiar_;
     rclcpp::Subscription<std_msgs::msg::String>::SharedPtr sub_timeout_;
+    rclcpp::Subscription<std_msgs::msg::String>::SharedPtr sub_reiniciar_;
 
-    // Nav2
+    // Nav2 action
     rclcpp_action::Client<NavigateToPose>::SharedPtr nav_client_;
     GoalHandleNav::SharedPtr goal_handle_;
 
-    // -------- Utilidad yaw ----------
+    // -------- UTILIDAD: Yaw ----------
     double yawFromQuat(const geometry_msgs::msg::Quaternion &q) {
         double siny = 2.0 * (q.w * q.z + q.x * q.y);
         double cosy = 1.0 - 2.0 * (q.y*q.y + q.z*q.z);
@@ -149,6 +179,48 @@ private:
         m.data = msg;
         pub_estado_->publish(m);
         RCLCPP_INFO(this->get_logger(), "%s", msg.c_str());
+    }
+
+    // ============================
+    //   REINICIO SEGURO
+    // ============================
+    void callbackReiniciar(const std_msgs::msg::String::SharedPtr msg) {
+        if (msg->data == "reiniciar") reiniciarNodo();
+    }
+
+    void reiniciarNodo() {
+        publicar("Reiniciando completamente el nodo...");
+
+        // Cancelar goal de forma segura sin matar el nodo
+        if (goal_handle_) {
+            try {
+                auto st = goal_handle_->get_status();
+
+                if (st == rclcpp_action::GoalStatus::STATUS_ACCEPTED ||
+                    st == rclcpp_action::GoalStatus::STATUS_EXECUTING)
+                {
+                    nav_client_->async_cancel_goal(goal_handle_);
+                    publicar("Navegación cancelada por reinicio.");
+                }
+
+            } catch (const std::exception &e) {
+                RCLCPP_WARN(this->get_logger(),
+                    "Error al cancelar goal durante reinicio: %s", e.what());
+            }
+        }
+
+        // Reset hard de todo
+        while (!cola_.empty()) cola_.pop();
+
+        odom_stable_ = false;
+        timeout_habilitado_ = false;
+        objetivos_descartados_ = 0;
+
+        goal_handle_.reset();   // <<< IMPORTANTE para evitar punteros colgantes
+
+        state_ = IDLE;
+        publicar("Reinicio completado correctamente.");
+        publicarCola();
     }
 
     // -------- Callback Timeout ON/OFF --------
@@ -180,11 +252,12 @@ private:
 
         pub_cola_actual_->publish(actual);
 
+        // lista completa
         std::queue<geometry_msgs::msg::PoseStamped> copia = cola_;
         std::stringstream ss;
         ss << "Cola completa: [";
-
         bool first = true;
+
         while (!copia.empty()) {
             auto &m = copia.front();
             if (!first) ss << ", ";
@@ -201,7 +274,6 @@ private:
     // -------- Callback Entrada Mesa --------
     void callbackEntradaMesa(const geometry_msgs::msg::PoseStamped::SharedPtr msg) {
         cola_.push(*msg);
-
         publicar("Mesa agregada a la cola.");
         publicarCola();
 
@@ -239,67 +311,93 @@ private:
         geometry_msgs::msg::PoseStamped odom_mapa;
         try {
             tf_buffer_->transform(odom_raw, odom_mapa, objetivo.header.frame_id);
-        } catch (...) {
-            return;
-        }
+        } catch (...) { return; }
 
         pub_odom_mapa_->publish(odom_mapa);
 
-        // -------- DISTANCIA --------
         double dx = objetivo.pose.position.x - odom_mapa.pose.position.x;
         double dy = objetivo.pose.position.y - odom_mapa.pose.position.y;
+        double dist = std::sqrt(dx*dx + dy*dy);
+
         std_msgs::msg::Float32 dist_msg;
-        dist_msg.data = std::sqrt(dx*dx + dy*dy);
+        dist_msg.data = dist;
         pub_distancia_objetivo_->publish(dist_msg);
 
-        // -------- NUEVOS YAW PUBLISH --------
-
-        // yaw odom crudo
+        // yaw
         double yaw_odom = yawFromQuat(odom_raw.pose.orientation);
-        std_msgs::msg::Float32 yaw_odom_msg; yaw_odom_msg.data = yaw_odom;
-        pub_yaw_odom_->publish(yaw_odom_msg);
-
-        // yaw en mapa
         double yaw_robot = yawFromQuat(odom_mapa.pose.orientation);
-        std_msgs::msg::Float32 yaw_mapa_msg; yaw_mapa_msg.data = yaw_robot;
-        pub_yaw_mapa_->publish(yaw_mapa_msg);
-
-        // yaw objetivo
         double yaw_goal = yawFromQuat(objetivo.pose.orientation);
-        std_msgs::msg::Float32 yaw_goal_msg; yaw_goal_msg.data = yaw_goal;
-        pub_yaw_objetivo_->publish(yaw_goal_msg);
 
-        // diferencia yaw normalizada
         double raw_diff = yaw_robot - yaw_goal;
         double dyaw = std::atan2(std::sin(raw_diff), std::cos(raw_diff));
-        std_msgs::msg::Float32 yaw_diff_msg; yaw_diff_msg.data = dyaw;
-        pub_yaw_diff_->publish(yaw_diff_msg);
 
-        // -------- VALIDACIÓN --------
+        std_msgs::msg::Float32 yaw_m;
+        yaw_m.data = yaw_odom; pub_yaw_odom_->publish(yaw_m);
+        yaw_m.data = yaw_robot; pub_yaw_mapa_->publish(yaw_m);
+        yaw_m.data = yaw_goal; pub_yaw_objetivo_->publish(yaw_m);
+        yaw_m.data = dyaw;     pub_yaw_diff_->publish(yaw_m);
+
+        // --------------------------
+        // VALIDACIÓN
+        // --------------------------
         if (state_ != WAITING_ODOM_CONFIRM) return;
 
-        bool pos_ok = dist_msg.data < TOLERANCIA_POS;
+        double tiempo_validando = (this->now() - inicio_validacion_odom_).seconds();
+
+        if (tiempo_validando > TIMEOUT_VALIDACION) {
+            publicar("Validación falló — timeout.");
+
+            std_msgs::msg::String vs; vs.data = "validacion_timeout";
+            pub_validacion_->publish(vs);
+
+            objetivos_descartados_++;
+            std_msgs::msg::Float32 n; n.data = objetivos_descartados_;
+            pub_objetivos_descartados_->publish(n);
+
+            cola_.pop();
+            publicarCola();
+
+            state_ = IDLE;
+            if (!cola_.empty()) iniciarNavegacion();
+            return;
+        }
+
+        if (dist > REINICIO_MOVIMIENTO || std::fabs(dyaw) > REINICIO_YAW) {
+            odom_stable_ = false;
+            odom_stable_start_ = this->now();
+        }
+
+        bool pos_ok = dist < TOLERANCIA_POS;
         bool ang_ok = std::fabs(dyaw) < TOLERANCIA_ANG;
 
-        if (pos_ok && ang_ok) {
-            if (!odom_stable_) {
-                odom_stable_ = true;
-                odom_stable_start_ = this->now();
-            }
+        if (!pos_ok || !ang_ok) {
+            std_msgs::msg::String vs;
 
-            if ((this->now() - odom_stable_start_).seconds() >= TIEMPO_ESTABILIDAD) {
+            if (!pos_ok) vs.data = "validacion_fallo_posicion";
+            else         vs.data = "validacion_fallo_orientacion";
 
-                publicar("Llegada confirmada por odometría.");
+            pub_validacion_->publish(vs);
 
-                cola_.pop();
-                publicarCola();
-
-                state_ = IDLE;
-
-                if (!cola_.empty()) iniciarNavegacion();
-            }
-        } else {
             odom_stable_ = false;
+            return;
+        }
+
+        if (!odom_stable_) {
+            odom_stable_ = true;
+            odom_stable_start_ = this->now();
+        }
+
+        if ((this->now() - odom_stable_start_).seconds() >= TIEMPO_ESTABILIDAD) {
+            publicar("Llegada confirmada por odometría.");
+
+            std_msgs::msg::String vs; vs.data = "validacion_ok";
+            pub_validacion_->publish(vs);
+
+            cola_.pop();
+            publicarCola();
+
+            state_ = IDLE;
+            if (!cola_.empty()) iniciarNavegacion();
         }
     }
 
@@ -335,7 +433,7 @@ private:
 
     // -------- Feedback --------
     void feedbackCallback(GoalHandleNav::SharedPtr handle,
-                          const std::shared_ptr<const NavigateToPose::Feedback>) 
+                          const std::shared_ptr<const NavigateToPose::Feedback>)
     {
         goal_handle_ = handle;
         publicar("Navegación en progreso...");
@@ -347,7 +445,7 @@ private:
 
         if (timeout_habilitado_) {
             if (duracion > TIMEOUT_NAV &&
-                result.code == rclcpp_action::ResultCode::SUCCEEDED) 
+                result.code == rclcpp_action::ResultCode::SUCCEEDED)
             {
                 publicar("Timeout excedido.");
                 state_ = ERROR;
@@ -362,6 +460,7 @@ private:
                 publicar("Nav2 éxito — validando con odometría...");
                 state_ = WAITING_ODOM_CONFIRM;
                 odom_stable_ = false;
+                inicio_validacion_odom_ = this->now();
                 break;
 
             case rclcpp_action::ResultCode::ABORTED:
@@ -385,7 +484,6 @@ private:
 
         publicarCola();
     }
-
 };
 
 int main(int argc, char **argv) {
